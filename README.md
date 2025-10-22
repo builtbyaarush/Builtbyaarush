@@ -1,16 +1,26 @@
 ## Hi there 👋
 
-<!--
-**builtbyaarush/Builtbyaarush** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Full-Stack Builder**, **AI Specialist**, and **Creator of wild digital experiments**.  
+I turn raw ideas into intelligent, living systems — from utility apps to emotional AI.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 What I Do Best
+- ⚙️ Build full-stack apps with brains  
+- 🤖 Develop & fine-tune AI models  
+- 🎮 Design game systems & creative tech  
+- 🧩 Research psychology, strategy, and innovation  
+
+---
+
+### 🌐 My Ecosystem
+- **BuiltByAarush** → my portfolio and digital lab  
+- **Lovable AI** → emotional AI experiences  
+- **Trishool** → game development dream company  
+
+---
+
+### ⚔️ Motto
+> “Code with spirit. Build with purpose.”
+
+---
